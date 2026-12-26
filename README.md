@@ -22,7 +22,3 @@ Anlatımını görmek için projenin adına bas:
 ## Kullandıklarım
 
 Java · C# · Dart · Python · JavaScript · PHP / Laravel · Unity · Godot · Flutter · Blender
-
-## Şu sıralar
-
-Yapay zekâ araçları ve otomasyonla çalışıyorum, siber güvenlikte de kendimi geliştiriyorum.
