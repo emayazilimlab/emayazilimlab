@@ -16,6 +16,8 @@ Anlatımını görmek için projenin adına bas:
 - 🌰 [**Butik Fındık**](projeler/butik-findik.md): e-ticaret sitesi
 - ✅ [**EMA Todo**](projeler/ema-todo.md): mobil görev uygulaması
 - 🤖 [**Kelime Botu**](projeler/kelime-botu.md): Telegram botu
+- 🎨 [**Görsel Tasarım Aracı**](projeler/gorsel-tasarim-araci.md): Canva benzeri tasarım uygulaması
+- 🔊 [**Söz Divanı**](projeler/soz-divani.md): sesli okuma uygulaması
 
 ## Kullandıklarım
 
